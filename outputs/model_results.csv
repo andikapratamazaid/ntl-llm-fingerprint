@@ -1,0 +1,9 @@
+model,accuracy,balanced_accuracy,macro_f1,split
+Style + Logistic Regression,0.352,0.352,0.3339,random
+Style + Random Forest,0.369,0.369,0.3625,random
+Style + Logistic Regression,0.3878,0.3874,0.3686,grouped_by_prompt
+Style + Random Forest,0.3537,0.3536,0.3477,grouped_by_prompt
+TF-IDF word + Logistic Regression,0.281,0.281,0.2823,random
+TF-IDF char + Logistic Regression,0.324,0.324,0.3243,random
+TF-IDF word + Logistic Regression,0.4639,0.4635,0.4557,grouped_by_prompt
+TF-IDF char + Logistic Regression,0.4639,0.4637,0.4606,grouped_by_prompt
