@@ -50,7 +50,7 @@ Top wording signals per model (TF-IDF coefficients) include discourse habits rat
 
 ## Run it
 
-Kaggle: create a notebook, attach the dataset `seyitkaangunes/ntl-extra-api-passages`, and copy `notebooks/name_that_llm_claude_fingerprint.ipynb` (it locates the CSV under `/kaggle/input` automatically, CPU only).
+Kaggle: run the published notebook, [Name That LLM: Which Claude Wrote It?](https://www.kaggle.com/code/andikapratamazaid/name-that-llm-which-claude-wrote-it) (dataset `seyitkaangunes/ntl-extra-api-passages` attached; it locates the CSV under `/kaggle/input` automatically, CPU only).
 
 Local:
 ```bash
